@@ -103,21 +103,14 @@ python project.py
 # 🎓 Academic Use
 
 This project demonstrates:
-
 File handling in Python
-
 Menu-driven programming
-
 Data validation
-
 Modular programming
-
 Real-world HR management logic
 
-👤 Author
+# 👤 Author
 
 Shailesh Sharma
-
 Python Developer
-
 Student | Computer Applications
