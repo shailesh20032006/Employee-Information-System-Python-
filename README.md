@@ -25,31 +25,31 @@ Search Employee by ID
 
 Modify Employee Details
 
-Name
+  Name
 
-Department
+  Department
 
-City
+  City
 
-Salary
+  Salary
 
-All Records
+  All Records
 
 Delete Employee
 
-Single / All
+  Single / All
 
-Temporary (Recycle Bin)
+  Temporary (Recycle Bin)
 
-Permanent
+  Permanent
 
 View Recycle Bin
 
 Recover Recycle Bin
 
-Single Record
+  Single Record
 
-All Records
+  All Records
 
 Salary Report
 
@@ -71,9 +71,13 @@ Logout
 Employee-Information-System/
 │
 ├── project.py               # Main Python source code
+
 ├── employee.xls             # Active employee records
+
 ├── recycle.bin              # Temporarily deleted records
+
 ├── autoID.xls               # Auto-generated employee IDs
+
 ├── README.md                # Project documentation
 
 # 🛠️ Technologies Used
@@ -97,20 +101,28 @@ Windows OS (uses msvcrt)
 
 Steps
 git clone https://github.com/shailesh20032006/Employee-Information-System.git
+
 cd Employee-Information-System
+
 python project.py
 
 # 🎓 Academic Use
-
 This project demonstrates:
+
 File handling in Python
+
 Menu-driven programming
+
 Data validation
+
 Modular programming
+
 Real-world HR management logic
 
 # 👤 Author
 
 Shailesh Sharma
+
 Python Developer
+
 Student | Computer Applications
