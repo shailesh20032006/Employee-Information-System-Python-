@@ -17,13 +17,13 @@ Role-based access control
 
 # 👨‍💼 Admin Panel Features
 
-Add Employee (Auto-generated Employee ID)
+- Add Employee (Auto-generated Employee ID)
 
-Show All Employees
+- Show All Employees
 
-Search Employee by ID
+- Search Employee by ID
 
-Modify Employee Details
+- Modify Employee Details:
       
       Name
       Department
@@ -31,41 +31,39 @@ Modify Employee Details
       Salary
       All Records
 
-Delete Employee
+- Delete Employee:
 
-  Single / All
+      Single / All
+      Temporary (Recycle Bin)
+      Permanent
 
-  Temporary (Recycle Bin)
+- View Recycle Bin
 
-  Permanent
+- Recover Recycle Bin:
 
-View Recycle Bin
+      Single Record
+      All Records
 
-Recover Recycle Bin
+- Salary Report
 
-  Single Record
+- Total Employee Count
 
-  All Records
-
-Salary Report
-
-Total Employee Count
-
-Logout
+- Logout
 
 # 👤 Employee (Customer) Panel Features
 
-Login using Username & Password
+-Login using Username & Password
 
-View only their own details
+- View only their own details
 
-Secure access (cannot see other employees' data)
+- Secure access (cannot see other employees' data)
 
-Logout
+- Logout
 
 # 🗂️ File Structure
 Employee-Information-System/
-│
+
+
 ├── project.py               # Main Python source code
 
 ├── employee.xls             # Active employee records
@@ -78,29 +76,31 @@ Employee-Information-System/
 
 # 🛠️ Technologies Used
 
-Language: Python 3
+- Language: Python 3
 
 Modules:
 
-os – file handling
+- os – file handling
 
-msvcrt – keyboard input (Windows)
+- msvcrt – keyboard input (Windows)
 
-Storage: File-based (.xls as text files)
+- Storage: File-based (.xls as text files)
 
 # ▶️ How to Run the Project
-Prerequisites
 
-Python 3.x
-
-Windows OS (uses msvcrt)
+      - Prerequisites
+      
+      - Python 3.x
+      
+      - Windows OS (uses msvcrt)
 
 Steps
-git clone https://github.com/shailesh20032006/Employee-Information-System.git
+      
+      - git clone https://github.com/shailesh20032006/Employee-Information-System.git
 
-cd Employee-Information-System
+      - cd Employee-Information-System
 
-python project.py
+      - python project.py
 
 # 🎓 Academic Use
 This project demonstrates:
