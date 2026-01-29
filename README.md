@@ -24,6 +24,7 @@ Show All Employees
 Search Employee by ID
 
 Modify Employee Details
+      
       Name
       Department
       City
