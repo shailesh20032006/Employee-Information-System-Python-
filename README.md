@@ -9,11 +9,11 @@ It allows administrators to add, view, modify, delete, and recover employee reco
 # Features-
 🔐 Authentication
 
-Admin Login
+- Admin Login
 
-Employee (Customer) Login
+- Employee (Customer) Login
 
-Role-based access control
+- Role-based access control
 
 # 👨‍💼 Admin Panel Features
 
@@ -26,15 +26,21 @@ Role-based access control
 - Modify Employee Details:
       
       Name
+  
       Department
+  
       City
+  
       Salary
+  
       All Records
 
 - Delete Employee:
 
       Single / All
+  
       Temporary (Recycle Bin)
+  
       Permanent
 
 - View Recycle Bin
@@ -64,15 +70,15 @@ Role-based access control
 Employee-Information-System/
 
 
-├── project.py               # Main Python source code
+├── project.py                           # Main Python source code
 
-├── employee.xls             # Active employee records
+├── employee.xls                         # Active employee records
 
-├── recycle.bin              # Temporarily deleted records
+├── recycle.bin                          # Temporarily deleted records
 
-├── autoID.xls               # Auto-generated employee IDs
+├── autoID.xls                           # Auto-generated employee IDs
 
-├── README.md                # Project documentation
+├── README.md                            # Project documentation
 
 # 🛠️ Technologies Used
 
@@ -94,7 +100,7 @@ Modules:
       
       - Windows OS (uses msvcrt)
 
-Steps
+- Steps:
       
       - git clone https://github.com/shailesh20032006/Employee-Information-System.git
 
@@ -105,15 +111,15 @@ Steps
 # 🎓 Academic Use
 This project demonstrates:
 
-File handling in Python
+- File handling in Python
 
-Menu-driven programming
+- Menu-driven programming
 
-Data validation
+- Data validation
 
-Modular programming
+- Modular programming
 
-Real-world HR management logic
+- Real-world HR management logic
 
 # 👤 Author
 
